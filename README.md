@@ -38,6 +38,9 @@ I’m looking for **internships in software development, web development, or dat
 
 ## Selected projects
 
+**Avenra Hospital ERP** · Development preview  
+I built a web app with JavaScript, Vite, Firebase, and Python that connects patient registration, appointments, outpatient visits, and billing. Using sample data, staff can also track lab requests, check pharmacy stock, and see which beds are available.
+
 **[Optimize X](https://github.com/arifmoin522-a11y/optimize-x)** · [Try the live demo](https://optimizex-compiler.web.app/)  
 An interactive compiler visualizer that lets you follow code through each stage of compilation and see how optimizations change it.
 
