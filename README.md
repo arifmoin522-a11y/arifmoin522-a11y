@@ -19,27 +19,7 @@ I’m looking for **internships in software development, web development, or dat
 
 ## 💻 Tech Stack
 
-<img src="https://img.shields.io/badge/Python-356B99?style=for-the-badge&amp;logo=python&amp;logoColor=white" alt="Python">
-<img src="https://img.shields.io/badge/Java-C74623?style=for-the-badge&amp;logo=openjdk&amp;logoColor=white" alt="Java">
-<img src="https://img.shields.io/badge/JavaScript-A66B00?style=for-the-badge&amp;logo=javascript&amp;logoColor=white" alt="JavaScript">
-<img src="https://img.shields.io/badge/C-405CA0?style=for-the-badge&amp;logo=c&amp;logoColor=white" alt="C">
-<img src="https://img.shields.io/badge/HTML5-CF411D?style=for-the-badge&amp;logo=html5&amp;logoColor=white" alt="HTML5">
-<img src="https://img.shields.io/badge/CSS3-1766B7?style=for-the-badge&amp;logo=css&amp;logoColor=white" alt="CSS3">
-<img src="https://img.shields.io/badge/REST%20APIs-7336B7?style=for-the-badge&amp;logo=postman&amp;logoColor=white" alt="REST APIs">
-
-<img src="https://img.shields.io/badge/pandas-241857?style=for-the-badge&amp;logo=pandas&amp;logoColor=white" alt="pandas">
-<img src="https://img.shields.io/badge/NumPy-126C90?style=for-the-badge&amp;logo=numpy&amp;logoColor=white" alt="NumPy">
-<img src="https://img.shields.io/badge/Matplotlib-266C9A?style=for-the-badge" alt="Matplotlib">
-<img src="https://img.shields.io/badge/scikit--learn-BC550F?style=for-the-badge&amp;logo=scikitlearn&amp;logoColor=white" alt="scikit-learn">
-<img src="https://img.shields.io/badge/OpenCV-5042BA?style=for-the-badge&amp;logo=opencv&amp;logoColor=white" alt="OpenCV">
-<img src="https://img.shields.io/badge/CNNs-864099?style=for-the-badge" alt="CNNs">
-
-<img src="https://img.shields.io/badge/MySQL-24658A?style=for-the-badge&amp;logo=mysql&amp;logoColor=white" alt="MySQL">
-<img src="https://img.shields.io/badge/MongoDB-197446?style=for-the-badge&amp;logo=mongodb&amp;logoColor=white" alt="MongoDB">
-<img src="https://img.shields.io/badge/Git-D33C22?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="Git">
-<img src="https://img.shields.io/badge/GitHub-282C36?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GitHub">
-<img src="https://img.shields.io/badge/VS%20Code-0968AE?style=for-the-badge&amp;logo=visualstudiocode&amp;logoColor=white" alt="VS Code">
-<img src="https://img.shields.io/badge/Jupyter-BB4716?style=for-the-badge&amp;logo=jupyter&amp;logoColor=white" alt="Jupyter">
+<p align="center"><img src="https://img.shields.io/badge/Python-356B99?style=for-the-badge&amp;logo=python&amp;logoColor=white" alt="Python"> <img src="https://img.shields.io/badge/Java-C74623?style=for-the-badge&amp;logo=openjdk&amp;logoColor=white" alt="Java"> <img src="https://img.shields.io/badge/JavaScript-A66B00?style=for-the-badge&amp;logo=javascript&amp;logoColor=white" alt="JavaScript"> <img src="https://img.shields.io/badge/C-405CA0?style=for-the-badge&amp;logo=c&amp;logoColor=white" alt="C"> <img src="https://img.shields.io/badge/HTML5-CF411D?style=for-the-badge&amp;logo=html5&amp;logoColor=white" alt="HTML5"> <img src="https://img.shields.io/badge/CSS3-1766B7?style=for-the-badge&amp;logo=css&amp;logoColor=white" alt="CSS3"> <img src="https://img.shields.io/badge/REST%20APIs-7336B7?style=for-the-badge&amp;logo=postman&amp;logoColor=white" alt="REST APIs"><br><img src="https://img.shields.io/badge/pandas-241857?style=for-the-badge&amp;logo=pandas&amp;logoColor=white" alt="pandas"> <img src="https://img.shields.io/badge/NumPy-126C90?style=for-the-badge&amp;logo=numpy&amp;logoColor=white" alt="NumPy"> <img src="https://img.shields.io/badge/Matplotlib-266C9A?style=for-the-badge" alt="Matplotlib"> <img src="https://img.shields.io/badge/scikit--learn-BC550F?style=for-the-badge&amp;logo=scikitlearn&amp;logoColor=white" alt="scikit-learn"> <img src="https://img.shields.io/badge/OpenCV-5042BA?style=for-the-badge&amp;logo=opencv&amp;logoColor=white" alt="OpenCV"> <img src="https://img.shields.io/badge/CNNs-864099?style=for-the-badge" alt="CNNs"><br><img src="https://img.shields.io/badge/MySQL-24658A?style=for-the-badge&amp;logo=mysql&amp;logoColor=white" alt="MySQL"> <img src="https://img.shields.io/badge/MongoDB-197446?style=for-the-badge&amp;logo=mongodb&amp;logoColor=white" alt="MongoDB"> <img src="https://img.shields.io/badge/Git-D33C22?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="Git"> <img src="https://img.shields.io/badge/GitHub-282C36?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GitHub"> <img src="https://img.shields.io/badge/VS%20Code-0968AE?style=for-the-badge&amp;logo=visualstudiocode&amp;logoColor=white" alt="VS Code"> <img src="https://img.shields.io/badge/Jupyter-BB4716?style=for-the-badge&amp;logo=jupyter&amp;logoColor=white" alt="Jupyter"></p>
 
 **CS fundamentals** · Data structures, database management systems, operating systems, computer networks
 
